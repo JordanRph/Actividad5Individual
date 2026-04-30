@@ -1,0 +1,44 @@
+@startuml
+
+' Entity
+abstract class Envio<<entity>> {
++ Codigo : string
++ Direccion: string
++ Peso: double
+}
+
+class Nacional <<entity>>{
++ Seguro : double
+}
+
+class Internacional <<entity>>{
++ CodigoAduana: string
++ Pais: string
+}
+
+class Repartidor <<entity>>{
++ Dni: string
++ Nombre: string
++ Telefono: string
+
++ ActualizarEstado(): void
+}
+
+class Gestor<<control>>{ 
++ CalcularCoste(): decimal
+}
+
+class Interfaz <<boundary>>{
++ Gestor: gestor
+}
+
+' Herencia
+Envio <|-- Nacional
+Envio <|-- Internacional
+
+' Relaciones
+Repartidor "1" -- "*" Envio 
+Gestor ..> Envio
+Gestor ..> Repartidor
+Interfaz --> Gestor
+@enduml
