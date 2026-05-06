@@ -4,7 +4,15 @@ using System.Text;
 
 namespace Actividad5EntornosIndividual
 {
-    internal class Repartidor
+    public class Repartidor
     {
+        public string Dni { get; set; } = null!;
+        public string Nombre { get; set; } = null!;
+        public string Telefono { get; set; } = null!;
+        public List<Envio> Envios { get; set; } = [];
+        public void ActualizarEstado()
+        {
+
+        }
     }
 }

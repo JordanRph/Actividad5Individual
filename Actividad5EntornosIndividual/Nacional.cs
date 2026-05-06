@@ -4,7 +4,8 @@ using System.Text;
 
 namespace Actividad5EntornosIndividual
 {
-    internal class Nacional
+    public class Nacional : Envio
     {
+        public double Seguro {  get; set; }
     }
 }

@@ -4,7 +4,11 @@ using System.Text;
 
 namespace Actividad5EntornosIndividual
 {
-    internal class Gestor
+    public class Gestor
     {
+        public decimal CalcularCoste(Envio envio)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

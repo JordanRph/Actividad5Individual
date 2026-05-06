@@ -4,7 +4,9 @@ using System.Text;
 
 namespace Actividad5EntornosIndividual
 {
-    internal class Internacional
+    public class Internacional : Envio
     {
+        public string CodigoAduana { get; set; } = null!;
+        public string Pais {  get; set; } = null!;
     }
 }
